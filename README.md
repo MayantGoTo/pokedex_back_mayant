@@ -26,27 +26,28 @@ Backend desarrollado con Spring Boot para la prueba técnica de Pokédex.
 - Maven
 - PostgreSQL
 
-## Configuración
+Dentro de la carpeta:
 
-Crear una base de datos llamada:
+```
+database/
+```
+
+se encuentra el archivo:
+
+```
+pokedex.sql
+```
+
+que contiene la creación de las tablas.
+
+Crear previamente una base de datos llamada:
 
 ```
 pokedex
 ```
 
-Modificar el archivo:
+y ejecutar el script antes de iniciar la aplicación.
 
-```
-src/main/resources/application.properties
-```
-
-Ejemplo:
-
-```properties
-spring.datasource.url=jdbc:postgresql://localhost:5432/pokedex
-spring.datasource.username=postgres
-spring.datasource.password=123456
-```
 
 ## Ejecutar
 
