@@ -1,0 +1,81 @@
+package com.mayant.pokedex.dto;
+
+import java.time.LocalDateTime;
+import java.util.Map;
+
+public class ErrorResponse {
+
+    private LocalDateTime fecha;
+    private int estado;
+    private String error;
+    private String mensaje;
+    private String ruta;
+    private Map<String, String> validaciones;
+
+    public ErrorResponse() {
+    }
+
+    public ErrorResponse(
+            LocalDateTime fecha,
+            int estado,
+            String error,
+            String mensaje,
+            String ruta,
+            Map<String, String> validaciones
+    ) {
+        this.fecha = fecha;
+        this.estado = estado;
+        this.error = error;
+        this.mensaje = mensaje;
+        this.ruta = ruta;
+        this.validaciones = validaciones;
+    }
+
+    public LocalDateTime getFecha() {
+        return fecha;
+    }
+
+    public void setFecha(LocalDateTime fecha) {
+        this.fecha = fecha;
+    }
+
+    public int getEstado() {
+        return estado;
+    }
+
+    public void setEstado(int estado) {
+        this.estado = estado;
+    }
+
+    public String getError() {
+        return error;
+    }
+
+    public void setError(String error) {
+        this.error = error;
+    }
+
+    public String getMensaje() {
+        return mensaje;
+    }
+
+    public void setMensaje(String mensaje) {
+        this.mensaje = mensaje;
+    }
+
+    public String getRuta() {
+        return ruta;
+    }
+
+    public void setRuta(String ruta) {
+        this.ruta = ruta;
+    }
+
+    public Map<String, String> getValidaciones() {
+        return validaciones;
+    }
+
+    public void setValidaciones(Map<String, String> validaciones) {
+        this.validaciones = validaciones;
+    }
+}
